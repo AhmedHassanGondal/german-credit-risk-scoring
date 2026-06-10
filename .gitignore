@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Testing / tooling
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Model artifacts & generated reports (reproducible via `python -m credit_risk.train`)
+models/
+reports/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# NOTE: data/german.data is intentionally committed — it is small and openly
+# redistributable, which keeps the project runnable out of the box.
